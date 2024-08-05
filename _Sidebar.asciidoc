@@ -1,0 +1,10 @@
+.English
+[%collapsible]
+====
+. link:./[EN]-Page-1[Subitem 1]
+====
+.Français
+[%collapsible]
+====
+. link:./[FR]-Page-1[Subitem 3]
+====
